@@ -2,13 +2,20 @@
  "ask_reason_for": [],
  "downweights": {
   "cost:paid": 1,
+  "field:business": -2,
+  "field:data_ai": -2,
+  "field:entrepreneurship": -2,
   "field:public_speaking": -2,
   "level:advanced": 1,
   "level:basic": 1,
   "organiser:cern": -3,
+  "organiser:fundacao da juventude": -2,
   "organiser:not stated": -2,
+  "organiser:smart coop germany berlin events": -2,
+  "type:competition": -2,
   "type:internship": -3,
-  "type:masterclass": -2
+  "type:masterclass": -2,
+  "type:other": -2
  },
  "etag_cache": {
   "http://apps.uc.pt/courses/DEM/LEM": {
@@ -27,7 +34,7 @@
    "last_modified": null
   },
   "https://aefeup.pt/": {
-   "body_sha256": "b6c65b792d3e4e5371781e5d4d07bc4e8a8794402fdf0b19a1b0fefce094be6f",
+   "body_sha256": "6b8ebf5a55719909c69310c61cb4e157b260658cb957d159311c1d6eb3df9fb7",
    "etag": null,
    "last_modified": null
   },
@@ -42,7 +49,7 @@
    "last_modified": "Tue, 11 Aug 2026 06:52:02 GMT"
   },
   "https://aktravelsltd.com/2026/11/08/stanford-surf-2027-fully-funded-research-fellowship": {
-   "body_sha256": "433a94f15239629849e0f0d6f83256aa051e1d818fe6a594d6c436d75e176f13",
+   "body_sha256": "a0b3993e7fbb4ccb7a19c591f5dbe0d50f31ed0d577bf6a322ad9e768385f367",
    "etag": null,
    "last_modified": null
   },
@@ -65,6 +72,11 @@
    "body_sha256": "a1103df623ad198a8fd4e4b6ec3eee1a919b64e1bd3dff18754ee606d120d17b",
    "etag": null,
    "last_modified": null
+  },
+  "https://careeropportunitydaily.com/international-research-internships-europe-undergraduate-2027": {
+   "body_sha256": "6155827bd2ca73f081b7225d0e7c6457c871db9ff79df9e85d93def2ebefeeaa",
+   "etag": null,
+   "last_modified": "Wed, 02 Dec 2026 10:32:55 GMT"
   },
   "https://careers.cern/jobs/short-term-internship": {
    "body_sha256": "ca3d0c91245d212feaadb22939b73e233dc2368c9c2673919819effad538136b",
@@ -92,7 +104,7 @@
    "last_modified": null
   },
   "https://careers.vestas.com/search/?q=&locationsearch=Portugal": {
-   "body_sha256": "31806e59f95922f9b5acb9c0d517ed38f28c75ab7f1dada0e05ed12740acdd55",
+   "body_sha256": "cd637a608760833c73515c4f69ce52dbb5ca9432e9dec05324c423fa5a013ca2",
    "etag": null,
    "last_modified": null
   },
@@ -112,7 +124,7 @@
    "last_modified": null
   },
   "https://conselhosdoconsultor.com/financas-para-todos-programa-gratuito-de-literacia-financeira": {
-   "body_sha256": "73329d54edcdf8e753ba95da2523ae80421397a8d6197007c2510c077f6c26d1",
+   "body_sha256": "978f5b195930ca3d00389045696d0eb2e40562e3641b325de873316107508709",
    "etag": null,
    "last_modified": null
   },
@@ -127,7 +139,7 @@
    "last_modified": "Tue, 01 Sep 2026 13:40:28 GMT"
   },
   "https://dares2dream.com/opportunities/cern-summer-student-programme": {
-   "body_sha256": "598956e8cf30d643236a0a846f6b848217b24c25dabaeef98fa2422e36874320",
+   "body_sha256": "6c51c2726a9740b4b012815d0bcc1a3817f061c816b3aa8e975cef955ad0915f",
    "etag": null,
    "last_modified": null
   },
@@ -161,10 +173,20 @@
    "etag": "\"694d25fb-9b0c42\"",
    "last_modified": "Thu, 25 Dec 2025 11:54:35 GMT"
   },
+  "https://education.esa.int/apply_for_space_technology_and_commercialisation_workshop_2027": {
+   "body_sha256": "dfaa985ea52c03be56cff24934b80cea23eebdd144c3cd8c502759be77270e71",
+   "etag": null,
+   "last_modified": null
+  },
   "https://en.wikipedia.org/wiki/Shell_Eco-marathon": {
    "body_sha256": "a0d8b787acd98dc0d4ea90850e76eea4ae16c9f7ae84fd3205a3eddb3ed81f73",
    "etag": null,
    "last_modified": "Mon, 17 Aug 2026 05:37:30 GMT"
+  },
+  "https://engmecanicaconcursos.com.br/concursos-2027": {
+   "body_sha256": "ec0f2661f8c82837582902acaf395d1b3abd9e224bf3f00e9f969be78fce0c16",
+   "etag": "W/\"4309f7c1fcd9449163fa20e0102509d4-ssl\"",
+   "last_modified": null
   },
   "https://epicure-hpc.eu/2026/01/16/epicure-hackathon-code-optimisation-for-heterogeneous-hpc-environments": {
    "body_sha256": "7fbe306a6b5014f38eecc1dd442d3e666ad1bd47985ab29cf6a267a919c76fab",
@@ -187,7 +209,7 @@
    "last_modified": null
   },
   "https://fe.up.pt/estudar/cursos-2/candidaturas": {
-   "body_sha256": "296c9ea56429ac4641b3f17437dc537e7cacd64abcc9ef787c3d2d6f11fdc3c3",
+   "body_sha256": "0e380dcc490eba34fbd5e5085376f2cc932aee45ae11cd5ed158b5f7f1d0deb4",
    "etag": null,
    "last_modified": null
   },
@@ -197,7 +219,7 @@
    "last_modified": null
   },
   "https://fellowship.mlh.com/apply": {
-   "body_sha256": "b401c1dd75e753d3d34be5e0fbac8898c2c9b379302381642ebb2da1e94e21fa",
+   "body_sha256": "4f789fd792ddd996a2757535eaadcae7476893aa4daa95afe03c544ff3a9c236",
    "etag": null,
    "last_modified": null
   },
@@ -207,14 +229,14 @@
    "last_modified": null
   },
   "https://financasparatodos.pt/particulares": {
-   "body_sha256": "7a4b94f5538bb79d4af66f7f36800cbda0f605752ff115e91a23430679184614",
+   "body_sha256": "848df8ec16707129242a316d6a3dce11616415e6bb5323cf7235879d9ffe5517",
    "etag": null,
    "last_modified": null
   },
   "https://forum.pt/saberes/debates-universitarios-no-tornadu-vence-se-pela-forca-das-ideias": {
-   "body_sha256": "a20e8a4ae62e6bcc0d1fdd28a12e258e32db22d6b94f8e86e61bc5d388389efa",
+   "body_sha256": "46c8159010f93ae9c8efd9b70aa6ff3cd46de145d8bdb39ed165374d5094cf08",
    "etag": null,
-   "last_modified": null
+   "last_modified": "Thu, 03 Dec 2026 00:28:36 GMT"
   },
   "https://foundersfounders.co/": {
    "body_sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
@@ -247,12 +269,12 @@
    "last_modified": null
   },
   "https://globalscholarshippoint.com/esa-student-internships": {
-   "body_sha256": "14cc468a0ea004fcd95e098fc8d6d4846358faaa3136c4439948de43a65a132b",
-   "etag": "\"4462-1795962928;gz\"",
+   "body_sha256": "91130cce29a0c9f05bff9175b6ddf8d61e2bb1af75700feb8f6f8d264a622980",
+   "etag": "\"7965-1796224042;gz\"",
    "last_modified": null
   },
   "https://hackathonhub.eu/events/ai-hacker-house-solstice-edition-porto-2026": {
-   "body_sha256": "15fb0fbd49d0ae86c13a04c3e1976ca346dadee30697eae470e147e3e045e420",
+   "body_sha256": "17df9d600b738e9610319ccf8a35b1eb2e8963dc407539e98b0b82b4312422c6",
    "etag": null,
    "last_modified": null
   },
@@ -301,6 +323,11 @@
    "etag": "W/\"048db6073e3dc1:0\"",
    "last_modified": "Thu, 14 May 2026 07:29:20 GMT"
   },
+  "https://ipp.pt/estagiosp.porto/index.html": {
+   "body_sha256": "221caf3c28db5fd298fa65c65da830578403481d22906691ef7b39156dc9c74e",
+   "etag": "W/\"048db6073e3dc1:0\"",
+   "last_modified": "Thu, 14 May 2026 07:29:20 GMT"
+  },
   "https://ipstartup.ips.pt/concursos-calls-eventos": {
    "body_sha256": "ca01a56f709b2bae8475146f585e843082d189f9865e7a9d8e5dd4b35a3923e9",
    "etag": null,
@@ -312,19 +339,19 @@
    "last_modified": null
   },
   "https://jobs.siemens.com/careers?location=Portugal": {
-   "body_sha256": "2a6ca67a7b44669b29ab77e8716907193faa2cdcdd757b77f3ded41650297a29",
+   "body_sha256": "5bc5c8b517d66fedd14fa0b862ad8b44fe441713b6da36cc21eacb057521c473",
    "etag": null,
-   "last_modified": "Sun, 29 Nov 2026 14:30:10 GMT"
+   "last_modified": "Thu, 03 Dec 2026 05:31:25 GMT"
   },
   "https://jobs.siemens.com/pt_PT/externaljobs/Home": {
-   "body_sha256": "53a5619a2122dae5224d6bd3d367d1adf4c78f24f03258ea83a47c2cf0212ef4",
+   "body_sha256": "fc2776a2d040a86b2899c03e1cfcc9a5f901ae7d0951b6355accd8f04f046cc3",
    "etag": null,
-   "last_modified": "Sun, 29 Nov 2026 14:30:14 GMT"
+   "last_modified": "Thu, 03 Dec 2026 05:31:29 GMT"
   },
   "https://jobs.siemens.com/pt_PT/externaljobs/SearchJobs": {
-   "body_sha256": "085c7d54c443de4b1563089976740a9361dd6eace9832014b0a81dac0be43c9e",
+   "body_sha256": "5fb0ed3b4021a11010ae4e34209e70d317d640785076a9742ae24b0a2078efc1",
    "etag": null,
-   "last_modified": "Sun, 29 Nov 2026 14:30:15 GMT"
+   "last_modified": "Thu, 03 Dec 2026 05:31:30 GMT"
   },
   "https://junifeup.pt/": {
    "body_sha256": "85d1fa1080cb24dad8b04ad6e1feb6db9bd66c4c91192cbc8d218759781909b0",
@@ -347,7 +374,7 @@
    "last_modified": null
   },
   "https://lu.ma/porto": {
-   "body_sha256": "b753f275765e3a98b66ae63e0856f9b3bac855c91f29e44eafa0e3c50e6554c6",
+   "body_sha256": "b4276e827aa1c3a9c280ae626cfebc4c15fd842ff249e4b4500dd04cb567992c",
    "etag": null,
    "last_modified": null
   },
@@ -372,7 +399,7 @@
    "last_modified": "Tue, 17 Mar 2026 02:02:18 GMT"
   },
   "https://mlh.io/seasons/2027/events": {
-   "body_sha256": "8342b99bac37f41a280475a44498ee76f12ec58cb1b8d1ccaedeffe14b9ebc33",
+   "body_sha256": "3411ea40c1a6ddd7cd2bed19937bd0ffaf76765f43e2a7792ef8bcfa68e0b045",
    "etag": null,
    "last_modified": null
   },
@@ -397,7 +424,7 @@
    "last_modified": null
   },
   "https://noticias.up.pt/2025/01/03/u-porto-reserva-mais-de-700-vagas-para-estudantes-internacionais": {
-   "body_sha256": "de849bed98fdde80d90c7a41d06ca058a9663d30cdbac8a64b50d742f4761b3f",
+   "body_sha256": "4e3623af28f2bebde9cedeea2c735b0328fc2c7d87166fa5eb55429a28289925",
    "etag": null,
    "last_modified": null
   },
@@ -407,7 +434,7 @@
    "last_modified": null
   },
   "https://noticias.up.pt/2026/03/02/u-porto-oferece-workshops-com-artistas-residentes": {
-   "body_sha256": "287a99b9516f42262fb2b5c979cc802509c9cda5cfeeaa7bfbbce4aeafd6743f",
+   "body_sha256": "28f0a7c8b2b8f176c2e63d7286853ec9e5755379185a8ee800ed4fcad4047ec2",
    "etag": null,
    "last_modified": null
   },
@@ -426,13 +453,18 @@
    "etag": null,
    "last_modified": null
   },
+  "https://noticias.up.pt/oportunidades/beyond-academia": {
+   "body_sha256": "0ee3769da87e78566c879e71797925424d6ec26bdf09a731c5255c848ab60322",
+   "etag": null,
+   "last_modified": null
+  },
   "https://noticias.up.pt/oportunidades/icbas-tecnico-a-superior-servico-de-planeamento-e-gestao-de-informacao-ref-a-teg-icbas-26-17/": {
    "body_sha256": "fdf2126b91cc48da101472b11c5504323daded64dcc12e6af5c7de952bca9672",
    "etag": null,
    "last_modified": null
   },
   "https://noticias.up.pt?p=240175": {
-   "body_sha256": "06c2dde1c1ec39efaace9e0517547c67df7928a6896c3240b247c232d6c8c903",
+   "body_sha256": "b705383884b49095b495eafd909673137d329de9d604de1442cc3b01f12ad282",
    "etag": null,
    "last_modified": null
   },
@@ -441,20 +473,35 @@
    "etag": null,
    "last_modified": "Mon, 10 Aug 2026 14:21:50 GMT"
   },
+  "https://opportunitiesfeed.com/2026/08/25/summer": {
+   "body_sha256": "5b9fa110cdf0761b77b19db65680ad164b2977c4b3707d3258b2a608fd38a0c4",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://opportunitiesforyouth.org/2026/09/15/schuman-challenge-2027-eu-u-s-academic-competition-for-undergraduate-students": {
+   "body_sha256": "8aa731a1551db5e4ea39dfc828025849e8ddf8eba377a21d788b3fdf98659916",
+   "etag": null,
+   "last_modified": null
+  },
   "https://opportunitiesforyouth.org/2026/09/15/schuman-challenge-2027-eu-u-s-academic-competition-for-undergraduate-students?amp=1": {
    "body_sha256": "a2cac179e944689247358b35e95be84a867b5b7d5e53ad5a647ca579bd0f0e61",
    "etag": null,
    "last_modified": null
   },
   "https://opportunitiesforyouth.org/2026/11/19/esa-student-internship-programme-2027-apply-for-paid-international-space-sector-internship-opportunities-across-science-engineering-it-business-and-more": {
-   "body_sha256": "e71c133c2da6f925065b77dd9aa77676207fa6ce5df0f02ccc626a5ac8ed7e28",
+   "body_sha256": "fa932c2dc75c03ecc441e34c0795b271444edcde828dc833e725f6da6816bdee",
    "etag": null,
-   "last_modified": "Sun, 29 Nov 2026 12:06:00 GMT"
+   "last_modified": null
+  },
+  "https://opportunitiesradar.com/category/exchange-programs/feed": {
+   "body_sha256": "ff6455df4b113077ec3a41655e1dd6b6c0ce778eaff4ebd64aa41909fc3e5e2d",
+   "etag": "W/\"bd97af35103491488deb03701f6ed257\"",
+   "last_modified": "Wed, 02 Dec 2026 10:39:38 GMT"
   },
   "https://osarch.org/events/openbim-hackathon-porto-2026": {
    "body_sha256": "05b2796df1e02b6f9c91e5ccd83e117223033ffbaca3350b8445998658eb064a",
-   "etag": "W/\"6b075c7a-25f4\"",
-   "last_modified": "Wed, 25 Nov 2026 22:08:58 GMT"
+   "etag": "W/\"6b0de641-25f4\"",
+   "last_modified": "Mon, 30 Nov 2026 21:10:25 GMT"
   },
   "https://oxbridge-scholars.co.uk/best-summer-schools-in-the-uk-for-international-students-2026": {
    "body_sha256": "4061a19d68d28f23d2e2dcd5780a0bd3fc3dfc435a63bc9775dfc525d978dae5",
@@ -462,8 +509,8 @@
    "last_modified": null
   },
   "https://oxfordsummerschools.com/best-engineering-summer-schools-for-high-school-students-2027": {
-   "body_sha256": "fa1be5a989cc8077695ec0f3f14cca23b3acf1b8838a2156e6c8f1175a3b1930",
-   "etag": "W/\"14p343pwo9x89o8\"",
+   "body_sha256": "a11b43947194de566ff0bba8f92d315ca1c6eabc890d12572846d94f488c4ec8",
+   "etag": "W/\"m2mjq1oe3u7vb7\"",
    "last_modified": null
   },
   "https://oxfordsummerschools.com/engineering": {
@@ -476,28 +523,38 @@
    "etag": null,
    "last_modified": null
   },
+  "https://piktalent.com/pt/destinos/portugal/porto/estagios-engenharia": {
+   "body_sha256": "479ea8d964ad2088271de4eaf8fea25994abd5ce5b39d2885dd995567f436b8e",
+   "etag": null,
+   "last_modified": "Mon, 30 Nov 2026 14:55:01 GMT"
+  },
   "https://preh8-portal.rexx-recruitment.com/job-offers.html": {
-   "body_sha256": "3701ef8c06528338d73aff170e9957580a9a5745d79a9dabe5a2ffbb64ead0a9",
+   "body_sha256": "2adfa55f9ce55afef0a4b9960e858281ab07213f5ac03126974ab9c531dde8c1",
    "etag": null,
    "last_modified": null
   },
   "https://preh8-portal.rexx-recruitment.com/job-offers.html?start=0": {
-   "body_sha256": "3701ef8c06528338d73aff170e9957580a9a5745d79a9dabe5a2ffbb64ead0a9",
+   "body_sha256": "2adfa55f9ce55afef0a4b9960e858281ab07213f5ac03126974ab9c531dde8c1",
    "etag": null,
    "last_modified": null
   },
   "https://preh8-portal.rexx-recruitment.com/job-offers.html?start=20": {
-   "body_sha256": "e43bcb1c8a2c93c45a06c0117e7110048c612a86e6d609a76afbe453fb749eb5",
+   "body_sha256": "a62c6842de9543b0abb23fdce1a141f2d5c8ff886dc46fe9da2d9e3bbfbedc64",
    "etag": null,
    "last_modified": null
   },
   "https://preh8-portal.rexx-recruitment.com/jobalert-eng.html": {
-   "body_sha256": "1ad842da2e9389006d1bbbce0b126d7340acba3446959c567e84995596b7684b",
+   "body_sha256": "32317ad7c6410760b2ab4994f70ebe6941e4bf4d5eb9bbe55e586d83d578d36c",
    "etag": null,
    "last_modified": null
   },
   "https://pt.teamlyzer.com/companies/trainees": {
-   "body_sha256": "3e0355cfd04da99fe4d3801234ffc09a171bf4fedefa2085fd90d381a64cf667",
+   "body_sha256": "4469ec8dedc4ce35a754fc045efd6f99d9d3cbf135164d3ea07edb014e25d878",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://publicpolicyinstitute.novasbe.pt/2026/11/08/debate-competition-open": {
+   "body_sha256": "4fb7e66543ae7872ca9524d657135c71575029dbac01d796b0ce46e8afcb9453",
    "etag": null,
    "last_modified": null
   },
@@ -571,8 +628,13 @@
    "etag": null,
    "last_modified": null
   },
+  "https://startupfunds.in/funding/port-mortem-2026-code-resurrection-hackathon": {
+   "body_sha256": "1a7edddfee21123d3011829af57bf4485256196c6fc6fa32262e32acdb9ab49d",
+   "etag": "\"175uxoiao3s2rpe\"",
+   "last_modified": null
+  },
   "https://startupportugal.com/pt/relatorios-contas-e-informacao-legal/": {
-   "body_sha256": "c1e830f3265ba759b7b90338f7308d7894545a7925a65027cb5aeb2e14fd2103",
+   "body_sha256": "69ec359bec0f7574da6bba73003c305d569f569621e5362c0d905fc5b2632371",
    "etag": null,
    "last_modified": null
   },
@@ -602,14 +664,14 @@
    "last_modified": null
   },
   "https://unstop.com/competitions": {
-   "body_sha256": "b57c4cc961bdb45a648e14d5e18f7fe76992e823aff675d18237f09fe5cb4bd6",
-   "etag": "W/\"6b098081-87dd\"",
-   "last_modified": "Fri, 27 Nov 2026 13:07:13 GMT"
+   "body_sha256": "da1fd50f20079fe8439fc6e9cc0b6847ed8b31064081ec5c6f46b800e5418ca7",
+   "etag": "W/\"6b100a3e-8831\"",
+   "last_modified": "Wed, 02 Dec 2026 12:08:30 GMT"
   },
   "https://unstop.com/hackathons": {
-   "body_sha256": "b57c4cc961bdb45a648e14d5e18f7fe76992e823aff675d18237f09fe5cb4bd6",
-   "etag": "W/\"6b098081-87dd\"",
-   "last_modified": "Fri, 27 Nov 2026 13:07:13 GMT"
+   "body_sha256": "da1fd50f20079fe8439fc6e9cc0b6847ed8b31064081ec5c6f46b800e5418ca7",
+   "etag": "W/\"6b100a3e-8831\"",
+   "last_modified": "Wed, 02 Dec 2026 12:08:30 GMT"
   },
   "https://uptec.up.pt/comunidade/estagios-e-bolsas": {
    "body_sha256": "af2efbce77d940c951a0b6c95f2dfe71a93b68806d200867dfeaf900801ef2d4",
@@ -632,14 +694,14 @@
    "last_modified": "Wed, 18 Nov 2026 01:53:35 GMT"
   },
   "https://viva-porto.pt/mostra-da-universidade-do-porto-espera-ultrapassar-15-mil-visitantes": {
-   "body_sha256": "ddd847e6bdd349e8d16748677ab58b21b7e510364cd7943bed97bcfea548345a",
+   "body_sha256": "ba3d5498c8edf192c8d23e2c7746e1cd55f8f03efaece705629d4f36e1e329c8",
    "etag": null,
-   "last_modified": null
+   "last_modified": "Thu, 03 Dec 2026 05:36:48 GMT"
   },
   "https://vivaportimao.pt/a-nao-perder/evento?idEvento=2818": {
-   "body_sha256": "fc02b026638a2f2dd92992be1bcca311fcf8c22eb7f0de07a9a913d99e374072",
+   "body_sha256": "ebfe2742c72bddf120d02bffde558bb86129488a8a2ff579644f4f98541a2201",
    "etag": null,
-   "last_modified": "Sun, 29 Nov 2026 14:35:42 GMT"
+   "last_modified": "Thu, 03 Dec 2026 05:33:57 GMT"
   },
   "https://wise-intern.org/home/how-apply": {
    "body_sha256": "c49c36993bc53b142145a8252e35fdefa58e490f27a7857457fff8aa4b762c29",
@@ -661,18 +723,23 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.carlbenzschool.kit.edu/registration-cbs-summer-schools-2027.php": {
+   "body_sha256": "558354e63d729c873859ab4991c7e20f6dcb6082f17cdffde297688912492df0",
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.chemeca.org/student-hackathon": {
    "body_sha256": "baf12283646a5a79b7cd1a73477615003bc7b35e03ad639964407376855bbb63",
    "etag": "W/\"2de1a69b6b61e97209ba808145dff31c\"",
    "last_modified": null
   },
   "https://www.cienciaviva.pt/agenda/": {
-   "body_sha256": "11fe3062046a1c587ccd7f42971f2e1c3899c36566a9f580a118b93c6b0b6973",
+   "body_sha256": "87d27087f3d2d7c0749c5ad20ab7428c0fa9ef4f1a277e0e37572ccd9444e5d4",
    "etag": null,
    "last_modified": null
   },
   "https://www.cienciaviva.pt/estagios/": {
-   "body_sha256": "9559aa314898d8ee1b565b8c4770280a71b3231351a94bd5d26a5eded10d6a5a",
+   "body_sha256": "6e88b3263b4aea302f04eb2239a37d9a427c85057fe14e12ac7f31a739fdcbb9",
    "etag": null,
    "last_modified": null
   },
@@ -682,7 +749,7 @@
    "last_modified": null
   },
   "https://www.cm-porto.pt/editais?t=73&c=5": {
-   "body_sha256": "3be04d2411e3fa9263bb067afaf5ccf36f23696abef2f4ddc216534a5b5244f2",
+   "body_sha256": "3aa9905535feaa27ba7409d8e29e8eb01f0ac806e30750649eb35985c08f14a4",
    "etag": null,
    "last_modified": null
   },
@@ -696,13 +763,18 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.cm-porto.pt/informacao-municipal/financas": {
+   "body_sha256": "ae5979ce87c3a8e0573c9a4902f56b4523aede73a5bd7aec342c828fa92b073d",
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.cm-porto.pt/informacao-municipal/formacao-e-desenvolvimento": {
-   "body_sha256": "cb89095741dd428b8bbe19ae84edc8c478a1d5a1bbbec64263a431f82566cc3e",
+   "body_sha256": "5093a4b2262e0d11bfb1bc91d423bfe484071ad6493111447d58bebb72421d90",
    "etag": null,
    "last_modified": null
   },
   "https://www.cm-porto.pt/informacao-municipal/informacao-municipal": {
-   "body_sha256": "d7748ee49cc92c857203a9678d32ef7fe08bdbc1c7c87e597f2b6555747abdff",
+   "body_sha256": "5eeaf5d2f278a9524728ce7fcd02644a760c7a2ca8d69c328576facfbe620aee",
    "etag": null,
    "last_modified": null
   },
@@ -711,20 +783,25 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.cm-porto.pt/informacao-municipal/recrutamento-e-selecao": {
+   "body_sha256": "9ee46f8f525b27996dda8bdb2578e60ca3bb358c571ed6d7a065d41575a064d3",
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.cm-porto.pt/informacao-municipal/recursos-humanos_1": {
-   "body_sha256": "b83004912ac5406745100f73ac507189f2f0b434e9426173f42ac3cdeba0ef73",
+   "body_sha256": "771219d1e47aca99cf52dbc137ec6930d72b1dc6ea79ab50b451723523d80fc2",
    "etag": null,
    "last_modified": null
   },
   "https://www.cm-porto.pt/juventude": {
-   "body_sha256": "7b5cb5312443d8de8eab5ba3d6fe8469fe900b71bfb5f5a73e4a9c79429aed54",
+   "body_sha256": "56e090f44b64bdcef66248b2650630958f1252db1c788603227944f28d78b6f1",
    "etag": null,
    "last_modified": null
   },
   "https://www.competition.southsummit.io/calls/south_summit_bilbao-bizkaia_2026": {
-   "body_sha256": "2cf10f5a88fa78778a850d48aebbe2543e4bdbed8f82b4fcd274c63cdfb02df5",
+   "body_sha256": "3d6bac7d51d2419b9697e1eef6d1da718413e3334e4fceebf50f274e0b948839",
    "etag": null,
-   "last_modified": "Thu, 26 Nov 2026 15:46:55 GMT"
+   "last_modified": "Wed, 02 Dec 2026 12:35:32 GMT"
   },
   "https://www.dailyinternship.com/": {
    "body_sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
@@ -747,9 +824,9 @@
    "last_modified": "Thu, 13 Aug 2026 09:17:42 GMT"
   },
   "https://www.eduavenues.com/blog/best-engineering-summer-programs": {
-   "body_sha256": "71a582d13fa477c086994676d76ceb9749c190a2f61bd8a15b7d2aa71fe4661d",
-   "etag": "W/\"08ded557d81b871f12821f282344a722\"",
-   "last_modified": "Sun, 29 Nov 2026 06:30:45 GMT"
+   "body_sha256": "a603ab7d8f4f342ea719f913de69892632e20b754b26466d3cad5f4c3a6c9253",
+   "etag": "W/\"eb05323bac55623fb87bb2f2d554f37c\"",
+   "last_modified": "Thu, 03 Dec 2026 05:36:40 GMT"
   },
   "https://www.educations.com/summer-courses/engineering-management/europe": {
    "body_sha256": "440979faaf6a4fcf9d04f4379107832ebaf638e0da184b6afac5396b8ec14fdf",
@@ -772,8 +849,8 @@
    "last_modified": "Thu, 13 Aug 2026 09:39:12 GMT"
   },
   "https://www.estagiotrainee.com/post/programa-estagio-porto-2026": {
-   "body_sha256": "ce2f530ed0f5c284b496738bb9100c44eba77672d4f697765c4c48855385320c",
-   "etag": "W/\"3f1b8dfb03ee7a1437b2abc1a030192c\"",
+   "body_sha256": "c9688689fa28b7f9fc056000b360ddd366db01c33145b29e7648b786b9f287d5",
+   "etag": "W/\"c271de2eca7dab1d1f6e855fc87b8eda\"",
    "last_modified": null
   },
   "https://www.etas.com/ww/en/about-etas/careers-at-etas/students/formula-student": {
@@ -786,13 +863,28 @@
    "etag": "\"lfpgtnepop3n37\"",
    "last_modified": null
   },
+  "https://www.extern.com/post/engineering-internships-summer-2027-guide": {
+   "body_sha256": "b4e619ab513c9c49e0f15d496a4b851cfb5ca411fadbb2bdecdae366c4863d7c",
+   "etag": null,
+   "last_modified": "Wed, 02 Dec 2026 19:38:53 GMT"
+  },
   "https://www.fabricadestartups.com/": {
-   "body_sha256": "fd737fdf39970d73dad633b87ebc8bd021da87127397144f9f6e090dc84a410e",
-   "etag": "W/\"f0c1ed1a290488d165de360558ce9e27\"",
+   "body_sha256": "a159be2b4d7f478d9afe033504fa304c26e7d7371f72eeb35e3726d021a6886d",
+   "etag": "W/\"1c59e183b231b1ff3104781a46e542aa--gzip\"",
    "last_modified": null
   },
   "https://www.fcsh.unl.pt/estatuto-de-estudante-internacional": {
    "body_sha256": "822d9d12b5d4dd24cab16a8ad77a6b3c12c9ae173c5d953968ab9dab8b891378",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.femaleswitch.com/startup-events/tpost/top-startup-events-student-entrepreneurship": {
+   "body_sha256": "1d719e619ed734507087038ffb129a19e0a78d4e4b6a0e3ef0bfa4d8e02f9ba3",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.financasparatodos.pt/particulares": {
+   "body_sha256": "2692443037b807a9159e9b900fe4bdb53bf4819906e8ae9e1c66b9d556081135",
    "etag": null,
    "last_modified": null
   },
@@ -807,8 +899,8 @@
    "last_modified": null
   },
   "https://www.formulastudent.pt/": {
-   "body_sha256": "54bec17d6113973a6c52f4eaf2b3ec1b7cca9d5e640df8f8a5f9e7a1428761b7",
-   "etag": "W/\"8b4c806f5c25a20209763eb724e79117\"",
+   "body_sha256": "c2f9bb81d0e70999f18cad9127f4b5f5c99d0c5227548ddf85d45f5f38ed27e5",
+   "etag": "W/\"6ce0e982d808e335371b69a21ddf75d6\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/about": {
@@ -817,49 +909,54 @@
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition": {
-   "body_sha256": "ba7a139f5b7f1ccded9ee74d583aae588039850dc74d33cf9ca6bd5bf96b63d7",
-   "etag": "W/\"7c2de047f3103baa562a82df88dd0ddd\"",
+   "body_sha256": "38ac2663b277ff991903d9580b60f9858a23b5a6a11c4189cb990c260ead1bba",
+   "etag": "W/\"2928ed3da7653c24478b561e15550dcf\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt23": {
-   "body_sha256": "e6b901371f86f0c440d3b01c8ac0fb2f998d8b4c66e799869c569c527c959c01",
-   "etag": "W/\"462df946f080c97bb4bdf4dafe44fd40\"",
+   "body_sha256": "9da35f6a71fc049536a41fdb1aaa0a93520358fbb154a97d232e04d42141bdfc",
+   "etag": "W/\"a5acec80840389b12f42c1a674e1b855\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt24": {
-   "body_sha256": "f654508f67c38aae9b543c6ff004e246c207b20bda17891fad988496fc5012e1",
-   "etag": "W/\"7c78b0b432dcb1d4eec8acf812e00cb1\"",
+   "body_sha256": "a4dae72012a1cd9a0def54b80fd9974ee5a09e9020d1237d195a6d08003d8d9f",
+   "etag": "W/\"c9fde87b937db4ae14f5403e557af51b\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt25": {
-   "body_sha256": "a135b773c990f21fba70d06601815ead0c720e14f1aa862dcb3db37ed9fc1a66",
-   "etag": "W/\"82f6140bcbd1cbe7b78901d4af105fa9\"",
+   "body_sha256": "fa1625d156aec9fdabf7ddbbd2872c11670f0bb64754011a0181773ac8f71b67",
+   "etag": "W/\"dfc44dcd11da862a712968400031ac46\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt25/c\u00f3pia-penalties-2025": {
-   "body_sha256": "e553c52e725349b75688f26abf0b50beacadbed8d00cf40e77a8388b460b2fe7",
-   "etag": "W/\"fee3ffeb1d71048322a6e182f9e713c6\"",
+   "body_sha256": "8f4c201eab2b3086d7784c0aa497041d8d06a15776a46fc434aa8d214f091858",
+   "etag": "W/\"82d90b7bb6cebfd888b92c9cf084fc0a\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt25/penalties-2025": {
-   "body_sha256": "51adcf00fb4b6b002c17a8558c817125c02030919569d4c3527a0935af54ad67",
-   "etag": "W/\"26591f464ba42507ce3ba6efb88e9e1d\"",
+   "body_sha256": "d28622595a2430a3074ee974b1eb07facd4b0a19bc6264787574b7350631b541",
+   "etag": "W/\"4c02340cfe50c6ca38bb5a15b4c3ea8d\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/fspt26": {
-   "body_sha256": "b3270861b8ba231490fe6670548bbbedebf9a95cc65df56a43c2963f3692b296",
-   "etag": "W/\"b67ab4b847821c212def74fb0c9703b3\"",
+   "body_sha256": "b35dec52c841bc517a4d5cc3626673a53ffe132157e55c96db9b6b68b9065f35",
+   "etag": "W/\"d70239e674eece58f9027bdd1984bcf2\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/pre-event-2025": {
-   "body_sha256": "6f595478d2ee7439708ee0fb8d0a1dbba74f3c44346ef7159d98922624312e78",
-   "etag": "W/\"03be9412676c6d1fccdb3f13790c5e1c\"",
+   "body_sha256": "4424a2ec8d5fc0962eb6b5ceee79764a847e718d1dc5d8b2309e8cae35ef3b0f",
+   "etag": "W/\"761157febc1ff95682c75c87c60ff6bd\"",
    "last_modified": null
   },
   "https://www.formulastudent.pt/competition/why-fspt": {
    "body_sha256": "01ee30c9fecd1776a0ac929b06268f34c7731caecf027b7c429131b361461e3d",
    "etag": "W/\"8318042989f93a5cce274631d386bc2f\"",
    "last_modified": null
+  },
+  "https://www.fsswitzerland.ch/Docs/FSPT_Registration_Terms_Conditions_2025_Competition_KGSA.pdf": {
+   "body_sha256": "896988380a41d77f6db5c20842b3622bf25402687a1d54c9859eae782f413ea5",
+   "etag": "\"28993-62beb076a9b80\"",
+   "last_modified": "Fri, 17 Jan 2025 18:25:02 GMT"
   },
   "https://www.fullscholarships.net/2026/10/erasmus-mundus-mechatronic-engineering.html": {
    "body_sha256": "a8d07827ce2e1e711648ddb53ad232ef8fd7aa9352f26325cffbbfd9df5151da",
@@ -881,8 +978,13 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.geniusymeios.pt/content/434/www.renascencadigitalacademy.pt": {
+   "body_sha256": "49e7b25d4f8aa5ffa461bd9d3ac3f9fbcaaa20a4612a61ccfa47383561185a99",
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.globalsouthopportunities.com/2026/11/18/summer-11": {
-   "body_sha256": "df044ea6304fca56252ea7ea7462a4c38e32e789772d964762013ab0925102ae",
+   "body_sha256": "024a01c855850aea8fdba225b286a66410916d2020a4084b2efcd31d0fc98daa",
    "etag": null,
    "last_modified": null
   },
@@ -899,6 +1001,11 @@
   "https://www.henhackshackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HenHacks": {
    "body_sha256": "b3dcf3e91c927a3c5d1594e97c5fad34466cbb991814f6b4cc24719f653422f8",
    "etag": "W/\"08dcc1d454bce07e95397e2f2f8a8920\"",
+   "last_modified": null
+  },
+  "https://www.iapmei.pt/pt/comunicacao/noticias/premio-jovens-inventores-2027-candidaturas-ate-30-de-setembro": {
+   "body_sha256": "a2c93250660d1dd09c1e846f84e46651d34d94d1e4e670de9ab23b33fd47b43d",
+   "etag": null,
    "last_modified": null
   },
   "https://www.iefp.pt/en/estagios": {
@@ -981,28 +1088,33 @@
    "etag": null,
    "last_modified": "Thu, 14 May 2026 12:49:34 GMT"
   },
+  "https://www.iscap.ipp.pt/destaques-1/noticias/workshop-literacia-financeira": {
+   "body_sha256": "f9d48710dfa1073bd8449dbf6c2f6cd69fbf4c4212fe35cd24ae8f2efa84a1b5",
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.isep.ipp.pt/New/ViewNew/7078": {
    "body_sha256": "3bb2b303fe92348739bc0eb668be7322c966c526d91a10432f5691d090215c5e",
    "etag": null,
    "last_modified": null
   },
   "https://www.jeronimomartins.com/en/careers/": {
-   "body_sha256": "d58f7110539bc402feb47fb035853c331d55277e0857b92c05bbdc0149351e4a",
+   "body_sha256": "1afc3e16e087e5e2a8d0db6f2b1f093d92de1b984fb141d8422e88716f12c853",
    "etag": null,
    "last_modified": null
   },
   "https://www.jeronimomartins.com/en/careers/students-and-recent-graduates/curricular-internship/": {
-   "body_sha256": "9efffd71a01f10bb5932c256190a812fb8405933bd0f71446f1c023e5baa3b1c",
+   "body_sha256": "d42ff1dad38abde140990fd5a384b7444068844d8e2ac490aadb7df0da1a465a",
    "etag": null,
    "last_modified": null
   },
   "https://www.jeronimomartins.com/en/careers/students-and-recent-graduates/professional-internship-programme/": {
-   "body_sha256": "33fabd8fa0867ff0e7efd6bf12ee5d189f4e87cd6ac41a0d077b35af4d77b92b",
+   "body_sha256": "4905462f9c7387bdb4c75bcd384dad43e09c7dbe89ba3f33bb67033539486a8a",
    "etag": null,
    "last_modified": null
   },
   "https://www.jeronimomartins.com/en/careers/students-and-recent-graduates/summer-internship-programme/": {
-   "body_sha256": "61a941f01add261a26dab0b82ebc04380ce8af5c7e3b20a36298514a4ded6b7f",
+   "body_sha256": "8cb6d34b73d25e249b64b3279a4fae23b5bed3d8864dd0b74772ac970b28bb35",
    "etag": null,
    "last_modified": null
   },
@@ -1012,7 +1124,7 @@
    "last_modified": "Sun, 29 Nov 2026 14:36:04 GMT"
   },
   "https://www.kaggle.com/competitions": {
-   "body_sha256": "e17c9f4b3a789f05eae79b5a51c5ec37553519bc20b0117e2c98c7625fa16015",
+   "body_sha256": "cd496c319fd54edefc9fe99c58fdf471c76cfe893cafa4dc6de5b7e5ab36f92c",
    "etag": null,
    "last_modified": null
   },
@@ -1022,7 +1134,7 @@
    "last_modified": null
   },
   "https://www.kirchhoff-automotive.com/career": {
-   "body_sha256": "d471bd68b2c2b020a14d0d85ac9c73880f22771013821e5cdc11aad74e4fc4f7",
+   "body_sha256": "bdd2cd13c16893d36e85c70c888ef78650f6dfe47fc8249244534fbaaa348f39",
    "etag": null,
    "last_modified": null
   },
@@ -1032,8 +1144,8 @@
    "last_modified": null
   },
   "https://www.meetup.com/find/?location=pt--Porto&source=EVENTS": {
-   "body_sha256": "d8f260f75cb5871b80c09231864e8f1f787986fadf367b8dcd624c5f200c76ec",
-   "etag": "W/\"fUQN7Cz9EPu3QMWrZuCUARoLPyjbnFiq\"",
+   "body_sha256": "1a583243bb60c3bdc43f4131a20b255ba4583808d1ea5abb827fe24ca1e02685",
+   "etag": "W/\"jOjpAPZtqIea5LLRg_3S-bE-eswLViK6\"",
    "last_modified": null
   },
   "https://www.mlh.com/seasons/2026/events": {
@@ -1057,24 +1169,24 @@
    "last_modified": null
   },
   "https://www.oern.pt/agenda/": {
-   "body_sha256": "8184cd5af0f2b3199cc71bbb7494eb56b79429de518c50a61716fd95af07c7c9",
+   "body_sha256": "94692db3928d70953d1fcca05018c636f7187041ddbe59e69c18b3323259e72b",
    "etag": null,
    "last_modified": null
   },
   "https://www.oern.pt/formacao/": {
-   "body_sha256": "0e3b102590177316ffa6d7429f17b6fc5936cbfd3922207079b42bbf45dec9fa",
+   "body_sha256": "1d4510dc28e276be37dd2db4bef68d98c256c36448db43d77ac4aa72462d5766",
    "etag": null,
    "last_modified": null
   },
   "https://www.oern.pt/temas/formacao/": {
-   "body_sha256": "861b93023d41b6888afe79118ca1adf716a40fd99fa3c4a9e86473e4346080d8",
+   "body_sha256": "3a6bd0eaea67bf662f408d8c469e78c31ba9af9945dff41c15f6331b069d9ef3",
    "etag": null,
    "last_modified": null
   },
   "https://www.opportunitiescircle.com/blog/top-competitions-for-international-students": {
-   "body_sha256": "70f56b0163f0d3f9586f6b8a031aae589e4f9dfe2b19980486314e12881ae320",
+   "body_sha256": "7702526489a4cd7325922ee54bd9b516fb8395627f2a1442e3cac1fa47dfdc2c",
    "etag": null,
-   "last_modified": null
+   "last_modified": "Thu, 03 Dec 2026 00:25:16 GMT"
   },
   "https://www.opportunitiescircle.com/cern-technical-student-program": {
    "body_sha256": "a30883b84e274ed270ab634c0f450a9be20fcb0d886c537661e277b07268086a",
@@ -1092,17 +1204,22 @@
    "last_modified": null
   },
   "https://www.porto.ucp.pt/en/events": {
-   "body_sha256": "86147008469d09054e3bef2555afdd61b6831ff0c7c6e5df399b2e11dc9e7401",
+   "body_sha256": "986774d0a19bbd175956ac33de300a73e4cba2739028542529e0a6ad3bc4d859",
    "etag": null,
    "last_modified": null
   },
   "https://www.porto.ucp.pt/en/study/scholarships-and-awards": {
-   "body_sha256": "c673ef0e06bd56e4afdef5cddb61587d3f8893311907dd023098c05dd79320ff",
+   "body_sha256": "1ae9b56dc8d4a5c18286e3a3ab66b2f4b5c423d6b19d7e6a409b326fbe0f784f",
    "etag": null,
    "last_modified": null
   },
   "https://www.preh.com/en/career/": {
-   "body_sha256": "3701ef8c06528338d73aff170e9957580a9a5745d79a9dabe5a2ffbb64ead0a9",
+   "body_sha256": "2adfa55f9ce55afef0a4b9960e858281ab07213f5ac03126974ab9c531dde8c1",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.rtp.pt/noticias/cultura/concurso-de-ideias-escolhe-mandatarios-jovens-da-guarda-capital-europeia-da-cultura_n1205335": {
+   "body_sha256": "b24033b4294a7b0c6a339f6d41a7501b52273fc377fbade959665c517fbe5b03",
    "etag": null,
    "last_modified": null
   },
@@ -1126,15 +1243,25 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.shell.com/eco-marathon": {
+   "body_sha256": "530453ff0bdcb7f65551406a59790cd1bdb7896e5786f41c08fbf1e7295c9732",
+   "etag": null,
+   "last_modified": "Wed, 02 Dec 2026 12:10:46 GMT"
+  },
   "https://www.shellecomarathon.com": {
    "body_sha256": "a42c43985386638d8d4f093ac724c7f8be3396200aeb9ab24fd6ad3d2fc06359",
    "etag": null,
    "last_modified": "Fri, 28 Aug 2026 10:00:37 GMT"
   },
-  "https://www.shellecomarathon.com/about/faq.html": {
-   "body_sha256": "05cb738e24ecae0c1e53ec0ca604add2c26284bad413392117e0e2cceeffbab0",
+  "https://www.shellecomarathon.com/2027-programme/_jcr_content/root/main/section/call_to_action_copy_/links/item0.stream/1790100454789/e9300d3b83d8003454abee550a0b4d182c196549/shell-eco-marathon-2027-official-rules-chapter-one.pdf": {
+   "body_sha256": "c70c4da8dfdc1208d5ab62a4949a25c556b78069603ae58e2149d1bd688b03d8",
    "etag": null,
-   "last_modified": "Wed, 25 Nov 2026 11:37:59 GMT"
+   "last_modified": "Tue, 22 Sep 2026 18:07:32 GMT"
+  },
+  "https://www.shellecomarathon.com/about/faq.html": {
+   "body_sha256": "faa3e4edc6cdeac140288d72a261d135a34174860f86efb19013cda0997289ab",
+   "etag": null,
+   "last_modified": "Wed, 02 Dec 2026 13:29:32 GMT"
   },
   "https://www.shellecomarathon.com/about/faq/gc-travel-stipend.html": {
    "body_sha256": "12458eb9d4fc17682f295766868986786c18d386a0fdd873af7b5f711d43475a",
@@ -1152,9 +1279,9 @@
    "last_modified": "Fri, 28 Aug 2026 09:46:34 GMT"
   },
   "https://www.siemens.com/corporate-information": {
-   "body_sha256": "3915854495b73e306775cdc87a83748b009a706b23de23a3f000e9dfc9a75731",
+   "body_sha256": "c7a35ac4b4bbdb07cfba24e2dafd3dda50ef5bccb892a154199c43ede13e3513",
    "etag": null,
-   "last_modified": "Fri, 27 Nov 2026 17:25:19 GMT"
+   "last_modified": "Wed, 02 Dec 2026 21:28:12 GMT"
   },
   "https://www.smartrecruiters.com/legal/general-privacy-policy/": {
    "body_sha256": "65ba4f9322de999e06bac3ddab7df376e288598e6231ee861cb2842e9416a866",
@@ -1167,14 +1294,14 @@
    "last_modified": null
   },
   "https://www.startupportugal.com/eventos/": {
-   "body_sha256": "7cf8089b8f486cdc60528700751b64feb6f414056a08fdf114d224b4a8a99c83",
+   "body_sha256": "fa7d328f8c59992087a962b2ae677f5b9e2719d66d02cebd6fdd5c61bf0bbd9f",
    "etag": null,
    "last_modified": null
   },
   "https://www.studely.com/en/talents": {
-   "body_sha256": "4c4aace30a38c41b9836a2f32f9f9d2b4b98fd19f925621f29f5f1dd6729e0c4",
+   "body_sha256": "244fd7cff38c094b111a1939241e91bdb5e3b9cb13584a2fbf7cbc4536fcb6a8",
    "etag": null,
-   "last_modified": "Fri, 27 Nov 2026 19:02:19 GMT"
+   "last_modified": "Wed, 02 Dec 2026 12:08:18 GMT"
   },
   "https://www.theesa.com/foundation/scholarships": {
    "body_sha256": "7036e5a0f927423287b1324fc5b9b3660093382bfa35e4c98a637fe3ebc9e044",
@@ -1191,8 +1318,18 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.ualg.pt/curso/1441/candidaturas?tipo=concurso-nacional": {
+   "body_sha256": "fe882a430cef47aa1540d0f85ac553f12722d8b3f391ed9b1453a6396777e809",
+   "etag": "\"1796275998-gzip\"",
+   "last_modified": "Thu, 03 Dec 2026 05:33:18 GMT"
+  },
   "https://www.ubi.pt/Evento/22855": {
    "body_sha256": "3e547a3cdd8a3ff19cc69e822522f32c48f12a1dc262f6fc19e2559b5076fe11",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.ubi.pt/Evento/23739": {
+   "body_sha256": "946db747523c414d68d9afb41f1fafeb8c69471befcd1081e657f4c4e47e62e1",
    "etag": null,
    "last_modified": null
   },
@@ -1203,6 +1340,11 @@
   },
   "https://www.umaia.pt/pt/ensino/candidaturas/estudantes-internacionais": {
    "body_sha256": "d0ceda2ea6ee79a0c81465d0a9244eeff96adab7b596e7b40b1b096863a5ac4a",
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.up.pt/eventos/event/vii-ciclo-workshops-mentoria-u-porto?from_unit=fpceup": {
+   "body_sha256": "d50225498d69fa2b12da32943e6c6509f245ef7ff04e9c92699183aae3178e73",
    "etag": null,
    "last_modified": null
   },
@@ -2207,6 +2349,22 @@
   {
    "date": "2026-09-01",
    "note": "in oje of the world's most advanced labs sounds amazing!"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Teaches me how to use ai, which aligns eith ine of my future objectives of"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "using ai to automate businesses"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Teaches me how to use ai, which aligns eith ine of my future objectives of"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "using ai to automate businesses"
   }
  ],
  "geocode_cache": {
@@ -2391,16 +2549,16 @@
    "municipality": null
   }
  },
- "last_imap_uid": 14120,
- "last_imap_uid_folder": 4,
- "next_event_id": 69,
+ "last_imap_uid": 14123,
+ "last_imap_uid_folder": 6,
+ "next_event_id": 74,
  "outcomes": [],
  "recurrence": {
   "concurso nacional de jovens empreendedores": [
    {
     "closes": "2026-04-05",
     "opens": "2026-06-01",
-    "seen": "2026-11-29",
+    "seen": "2026-12-03",
     "start": null,
     "title": "Concurso Nacional de Jovens Empreendedores 2026",
     "year": 2026
@@ -2420,7 +2578,7 @@
    {
     "closes": null,
     "opens": null,
-    "seen": "2026-11-29",
+    "seen": "2026-12-03",
     "start": "2026-12-03",
     "title": "LeadCraft Porto",
     "year": 2026
@@ -2446,11 +2604,21 @@
     "year": 2026
    }
   ],
+  "startup pitch event validate your idea ep2": [
+   {
+    "closes": null,
+    "opens": null,
+    "seen": "2026-12-03",
+    "start": "2026-12-05",
+    "title": "Startup Pitch event - Validate your idea - Ep2",
+    "year": 2026
+   }
+  ],
   "what can claude ai really do for your business": [
    {
     "closes": null,
     "opens": null,
-    "seen": "2026-11-29",
+    "seen": "2026-12-03",
     "start": "2026-12-03",
     "title": "What can Claude AI really do for your business?",
     "year": 2026
@@ -2468,8 +2636,8 @@
   ]
  },
  "tavily": {
-  "date": "2026-11-29",
-  "month": "2026-11",
+  "date": "2026-12-03",
+  "month": "2026-12",
   "month_used": 29,
   "used": 29
  }
