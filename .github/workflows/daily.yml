@@ -2,11 +2,10 @@ name: opportunity-scout
 
 on:
   schedule:
-    # Portugal observes DST. Both crons fire daily; main.py's guard runs only
-    # the one landing inside 06:00-07:00 Europe/Lisbon (the other exits in
-    # seconds). 30 5 UTC = 06:30 local in summer (WEST), 30 6 UTC in winter (WET).
-    - cron: "30 5 * * *"
-    - cron: "30 6 * * *"
+    # GitHub often starts these hours late, so there are several attempts.
+    # The first to start at or after target_hour (config/filters.yaml, Lisbon
+    # time) sends the digest; the others exit in seconds.
+    - cron: "17 1,3,5,7,9 * * *"
   workflow_dispatch: {}        # manual runs bypass the hour guard
 
 permissions:
@@ -22,6 +21,10 @@ jobs:
     timeout-minutes: 25        # belt-and-braces over the internal 20-min stop
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued run would otherwise check out the commit from when it was
+          # triggered, miss last_sent_date and send the digest twice.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:

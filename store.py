@@ -49,6 +49,7 @@ def default_state() -> dict:
         "downweights": {},       # "type:hackathon" / "organiser:x" / "field:y" -> count
         "feedback_reasons": [],  # [{event_id, reason, date}]
         "ask_reason_for": [],
+        "last_sent_date": "",    # scheduled runs after this one skip the day
         "last_imap_uid": 0,
         "last_imap_uid_folder": 0,
         "outcomes": [],

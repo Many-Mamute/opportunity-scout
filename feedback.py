@@ -223,15 +223,19 @@ def poll_inbox(store: Store, state: State, cfg: dict, today: date, *,
         with imaplib.IMAP4_SSL("imap.gmail.com", 993) as imap:
             imap.login(gmail_address, app_password)
             _ensure_folder(imap, folder)          # create it if missing
+            # A reply filed away from the inbox shows up as new mail in the
+            # folder, so without this every reply counted twice.
+            handled = set()
             for mailbox in ("INBOX", f'"{folder}"'):
                 _poll_one(imap, mailbox, folder, store, state, cfg, today,
-                          diagnostics)
+                          diagnostics, handled)
     except Exception as e:                          # noqa: BLE001
         diagnostics["feedback_error"] = f"{type(e).__name__}: {e}"[:200]
 
 
 def _poll_one(imap, mailbox: str, folder: str, store: Store, state: State,
-              cfg: dict, today: date, diagnostics: dict) -> None:
+              cfg: dict, today: date, diagnostics: dict,
+              handled: set) -> None:
     in_inbox = mailbox.strip('"') == "INBOX"
     key = "last_imap_uid" if in_inbox else "last_imap_uid_folder"
     try:
@@ -254,6 +258,10 @@ def _poll_one(imap, mailbox: str, folder: str, store: Store, state: State,
             state.data[key] = max(int(state.data.get(key, 0)), int(uid))
             if msg.get("X-Opportunity-Scout"):
                 continue                          # our own digest, not a reply
+            message_id = msg.get("Message-ID")
+            if message_id and message_id in handled:
+                continue
+            handled.add(message_id)
             parsed = parse_body(_plain_part(msg))
             stats = apply_feedback(parsed, store, state, cfg, today)
             diagnostics.setdefault("feedback", []).append(stats)

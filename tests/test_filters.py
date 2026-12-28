@@ -156,7 +156,7 @@ def test_fixture_end_to_end_through_pipeline(tmp_path):
     [e] = parse_jsonld(html, "https://www.eventbrite.com/e/x", "eventbrite-porto", 200)
     filters.classify(e, CFG, html)
     enrich_estimates(e, CFG)
-    ok, reason = filters.apply_all(e, CFG)
+    ok, reason = filters.apply_all(e, CFG, today=TODAY)
     assert ok, reason
     assert e.type == "hackathon" and "mechanical" in e.fields
     assert e.team_requirement == "team_required"
