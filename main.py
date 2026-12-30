@@ -124,14 +124,22 @@ def load_cfg():
     return fcfg, scfg["sources"]
 
 
-def guard(cfg: dict, args) -> bool:
-    """Two crons fire year-round to survive DST; only the one landing inside
-    the local target-hour window runs. Manual workflow_dispatch, local runs
-    and --dry-run bypass the guard."""
+def guard(cfg: dict, args, state: State, now: datetime) -> str:
+    """Why this scheduled run should stop, or "" when it should go ahead.
+
+    GitHub can start a cron many hours late, so requiring one exact hour meant
+    that a late run skipped the day and still reported success. Instead, the
+    first run at or after target_hour does the work and the rest see that
+    today's digest has gone out. Manual workflow_dispatch, local runs and
+    --dry-run bypass the guard."""
     if args.dry_run or os.environ.get("GITHUB_EVENT_NAME", "") != "schedule":
-        return True
-    tz = ZoneInfo(cfg["settings"]["timezone"])
-    return datetime.now(tz).hour == int(cfg["settings"]["target_hour"])
+        return ""
+    target = int(cfg["settings"]["target_hour"])
+    if now.hour < target:
+        return f"Before {target:02d}:00 {cfg['settings']['timezone']}"
+    if state.data.get("last_sent_date") == now.date().isoformat():
+        return "Today's digest was already sent"
+    return ""
 
 
 def main(argv=None) -> int:
@@ -152,12 +160,15 @@ def main(argv=None) -> int:
 
     if args.deliver:
         return deliver(cfg)
-    if not guard(cfg, args):
-        print("Outside the 06:00–07:00 Europe/Lisbon window for this cron — exiting.")
-        return 0
 
     tz = ZoneInfo(cfg["settings"]["timezone"])
     now = datetime.now(tz)
+    state = State(ROOT / "data" / "state.json")
+    skip = guard(cfg, args, state, now)
+    if skip:
+        print(f"{skip} — exiting.")
+        return 0
+
     today = now.date()
     sunday = today.weekday() == 6
     start = time.monotonic()
@@ -166,13 +177,12 @@ def main(argv=None) -> int:
         cfg["settings"]["max_detail_pages_per_source"] *= \
             cfg["settings"]["backfill_detail_multiplier"]
 
-    state = State(ROOT / "data" / "state.json")
     store = Store(ROOT / "data" / "seen.jsonl", ROOT / "data" / "events.db", state)
     diag = {"sources_queried": 0, "sources_errored": {}, "rejected": {}}
 
     gmail = os.environ.get("GMAIL_ADDRESS", "")
     app_pw = os.environ.get("GMAIL_APP_PASSWORD", "")
-    recipient = os.environ.get("RECIPIENT_EMAIL", "mabcec2019@gmail.com")
+    recipient = os.environ.get("RECIPIENT_EMAIL", "") or gmail
 
     # 1. feedback first, so today's digest reflects it
     if not args.dry_run and gmail and app_pw:
@@ -455,6 +465,7 @@ def main(argv=None) -> int:
     else:
         email_render.send(subject, html, text, gmail_address=gmail,
                           app_password=app_pw, recipient=recipient)
+        state.data["last_sent_date"] = today.isoformat()
 
     # 7. persist — seen.jsonl is the durable truth, committed by the workflow
     store.prune(today)

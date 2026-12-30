@@ -1,7 +1,7 @@
 # All behaviour knobs live here. sources.yaml only lists where to look.
 
 settings:
-  target_hour: 5            # local hour both crons must land in
+  target_hour: 5            # scheduled runs that start before this local hour do nothing
   send_at: "06:00"          # exact delivery time; the deliver job sleeps to it
   max_send_wait_min: 20     # never hold a runner longer than this              # local Europe/Lisbon hour the scheduled run may execute in
   timezone: Europe/Lisbon

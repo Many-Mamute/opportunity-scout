@@ -21,7 +21,7 @@ from dateutil import parser as dateparser
 from models import NOT_STATED, Event, Stage
 
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
-GEMINI_URL = GEMINI_BASE + "/models/{model}:generateContent?key={key}"
+GEMINI_URL = GEMINI_BASE + "/models/{model}:generateContent"
 
 # Google retires and renames Gemini models on its own schedule; a hardcoded
 # name is a time bomb that silently empties the digest. On a 404 the scout asks
@@ -33,8 +33,8 @@ _MODEL_PREFERENCE = ["flash-lite", "flash", "pro"]
 def discover_model(api_key: str, diagnostics: dict) -> Optional[str]:
     """Ask ListModels what this key can actually call."""
     try:
-        r = requests.get(f"{GEMINI_BASE}/models?key={api_key}&pageSize=100",
-                         timeout=20)
+        r = requests.get(f"{GEMINI_BASE}/models?pageSize=100",
+                         headers={"x-goog-api-key": api_key}, timeout=20)
         r.raise_for_status()
         names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
                  if "generateContent" in m.get("supportedGenerationMethods", [])]
@@ -311,8 +311,9 @@ def _one_gemini_call_raw(prompt: str, api_key: str, model: str):
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0,
                                  "response_mime_type": "application/json"}}
-    r = requests.post(GEMINI_URL.format(model=model, key=api_key),
-                      json=body, timeout=60)
+    # Keep the key out of the URL: request errors quote it, and they are emailed.
+    r = requests.post(GEMINI_URL.format(model=model), json=body,
+                      headers={"x-goog-api-key": api_key}, timeout=60)
     r.raise_for_status()
     text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
     text = re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M).strip()

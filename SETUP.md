@@ -54,38 +54,20 @@ A **Secret** is a value GitHub stores encrypted and hands to your workflow at ru
 | `GEMINI_API_KEY` | from step 5 |
 | `GMAIL_ADDRESS` | your full Gmail address |
 | `GMAIL_APP_PASSWORD` | the 16 characters from step 3, no spaces |
-| `RECIPIENT_EMAIL` | `mabcec2019@gmail.com` |
+| `RECIPIENT_EMAIL` | the address that should receive the digest |
 
 ## 7. Understand the workflow and its schedule
 
 A **workflow** is a recipe (the file `.github/workflows/daily.yml`) that GitHub runs for you on its own computers; a **cron schedule** is the line inside it saying *when*, written as `minute hour * * *` in UTC time.
 
-The run happens in **two phases**, which is how the digest arrives at 06:30 exactly without wasting Actions minutes:
-
-| Time (Lisbon) | Phase | What it does | Duration |
-|---|---|---|---|
-| 05:05 | `prepare` | scrapes, filters, ranks, cross-checks, renders, and parks the digest in `data/outbox.json` | ~6 min |
-| 05:50 | `deliver` | reads the parked digest, sleeps until exactly **06:00**, sends | ~10 min (mostly sleeping) |
-
-The delivery job fires ten minutes early on purpose. GitHub starts scheduled runs late — 3 to 8 minutes on this repo, which is why a 06:30 cron produced 06:33 and 06:38 deliveries. The job absorbs that delay by sleeping off whatever time is left before `send_at`. If GitHub is so late that 06:00 has already passed, it sends immediately rather than waiting a day. Change the time with `send_at` in `config/filters.yaml`, and move the four crons to match.
-
-GitHub bills by wall-clock time, so holding one job open from 06:10 to 06:30 would cost 20 idle minutes a day (~600 min/month). Two separate jobs cost about 7 minutes a day instead, and the mail still lands at 06:30.
-
-Portugal switches between UTC+0 and UTC+1, so each phase has **two** crons. A cheap shell step checks the Lisbon clock *before* installing anything, so a wrong-DST wake-up costs seconds rather than a billed minute. Nothing to configure.
-
-**If the 06:10 job fails**, the 06:30 job finds no digest, exits non-zero and GitHub emails you. It will never send a stale digest from a previous day either — it checks the date on the outbox first.
+GitHub often starts scheduled runs hours late, so the workflow tries five times a night (01:17, 03:17, 05:17, 07:17 and 09:17 UTC). The first run that starts at or after `target_hour` (05:00 Lisbon time, in `config/filters.yaml`) builds and sends the digest and records the date in `data/state.json`. Every other run that day sees the date and stops in seconds. The digest therefore arrives once a day, at a time that depends on GitHub.
 
 The workflow also has `workflow_dispatch`, which means you can press a button to run it manually at any time; manual runs skip the clock check.
 
 ## 8. First run
 
 1. In your repo click the **Actions** tab. If GitHub asks you to enable workflows, click enable.
-2. Click **opportunity-scout** in the left list → **Run workflow**. A **mode** dropdown appears:
-   - **full** (default) — build and email immediately. Use this for testing; you never have to wait until 06:30.
-   - **prepare** — build now and queue it for the 06:30 delivery job.
-   - **deliver** — send whatever is currently queued.
-
-**The daily schedule is already automatic.** Once `daily.yml` is on your default branch, the four crons fire every morning on their own — there is nothing else to switch on. Two caveats worth knowing: GitHub disables scheduled workflows in a repository with no activity for 60 days (it emails you first, and one click re-enables them), and scheduled runs can start a few minutes late when GitHub is busy, which is part of why the prepare phase has a 20-minute head start on the 06:30 delivery.
+2. Click **opportunity-scout** in the left list → **Run workflow**. It builds and emails straight away. The daily schedule needs no switching on.
 3. Wait a few minutes; a digest should arrive at the recipient address. The very first run backfills every currently-open opportunity into the database but still emails only the top 20 — the backlog drains over the following days and Sunday roundups. (Optionally, for a bigger first sweep, run locally once with `--backfill`, step 10, and push the resulting `data/` files.)
 
 ## 9. Reading the Actions log when a run fails
@@ -111,9 +93,7 @@ Run the tests any time with `python -m pytest tests` — they use fixture HTML a
 
 ## 11. Changing the send time
 
-Edit `target_hour` in `config/filters.yaml` (local Lisbon hour), then move the four crons in `.github/workflows/daily.yml`, keeping the 20-minute gap between the prepare pair and the deliver pair, and keeping each pair one hour apart for DST. The `case` statement in the "Decide what this run should do" step lists the cron strings — update those to match, or the workflow will not know which phase to run.
-
-For example, to deliver at 07:00 instead: prepare crons `40 5` and `40 6`, deliver crons `0 6` and `0 7`, `target_hour: 7`.
+Edit `target_hour` in `config/filters.yaml` (Lisbon time). The digest never goes out before it. Keep some crons in `.github/workflows/daily.yml` later than that hour.
 
 ## 12. Adding a source
 
@@ -147,7 +127,7 @@ Anything you write after the ID, or on a following line, is kept as a justificat
 
 | Service | Free allowance | Scout's own cap | When exhausted |
 |---|---|---|---|
-| GitHub Actions | 2,000 min/month (private repos, Free plan) | ~6 min prepare + ~10 min deliver (mostly the wait to 06:00) + two ~15-sec guard exits ≈ 500 min/mo | Runs stop until the month resets; GitHub emails you. |
+| GitHub Actions | 2,000 min/month (private repos, Free plan) | one ~10 min run + four short exits a day, each billed as 1 min ≈ 420 min/mo | Runs stop until the month resets; GitHub emails you. |
 | Tavily | 1,000 credits/month | 40/day and 900/month, both persisted in `data/state.json`. One run uses ~17: 11 for the search sweep, up to 6 for cross-checking events with missing facts. | Search sweep is skipped; diagnostics say so; Tier 1 sources still run. |
 | Gemini (Flash-Lite, AI Studio) | ~1,000 requests/day free | ≤30 batched calls/run | Leftover pages are listed as "dropped at the LLM cap" in diagnostics — never invented. |
 | Gmail SMTP/IMAP | ~2,000 sends/day | 1 email/day | Not reachable at this volume. |
@@ -198,7 +178,7 @@ Apple Mail, iOS Mail and Thunderbird collapse these properly. Gmail strips the `
 
 Nothing you send is read by a person or by an AI in a chat window. The workflow polls the Gmail inbox over IMAP at the **start of every run**, before it scrapes anything. So:
 
-- A reply sent at 14:00 is applied during the next morning's 06:10 prepare run, and its effect shows in that morning's digest.
+- A reply sent at 14:00 is applied during the next scheduled run, and its effect shows in that digest.
 - To apply it immediately, trigger a manual run (**Actions → Run workflow → mode: full**).
 - The poller tracks the highest message UID it has processed, so nothing is read twice and nothing is missed if Gmail marks a message read.
 - The digest itself lands in the same inbox. It carries an `X-Opportunity-Scout` header and is fingerprinted by its own text, so it is skipped rather than parsed as feedback.

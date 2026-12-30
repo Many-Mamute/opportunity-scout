@@ -210,3 +210,40 @@ class _ctx:
 
     def __exit__(self, *a):
         return False
+
+
+def test_reply_filed_into_the_folder_counts_once(tmp_path, monkeypatch):
+    """Filing a reply away makes it new mail in the folder polled next."""
+    raw = (b"Subject: Opportunity Scout feedback\r\nMessage-ID: <a@b>\r\n\r\n"
+           b"interested: E-0001\r\n")
+
+    class FakeImap:
+        def __init__(self, *a):
+            self.boxes = {"INBOX": {5: raw}, "Opportunity Scout": {}}
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def login(self, *a): pass
+        def create(self, *a): pass
+        def expunge(self): pass
+        def select(self, box):
+            self.box = box.strip('"')
+            return "OK", None
+        def uid(self, cmd, *args):
+            if cmd == "search":
+                return "OK", [b" ".join(b"%d" % u for u in self.boxes[self.box])]
+            if cmd == "fetch":
+                return "OK", [(b"", self.boxes[self.box][int(args[0])])]
+            if cmd == "copy":
+                self.boxes[args[1].strip('"')][1] = self.boxes[self.box][int(args[0])]
+            return "OK", None
+
+    import feedback
+    applied = []
+    monkeypatch.setattr(feedback.imaplib, "IMAP4_SSL", FakeImap)
+    monkeypatch.setattr(feedback, "apply_feedback",
+                        lambda parsed, *a: applied.append(parsed["interested"]) or {})
+    diag = {}
+    feedback.poll_inbox(None, feedback.State(tmp_path / "s.json"), {"settings": {}},
+                        None, gmail_address="a", app_password="b", diagnostics=diag)
+    assert "feedback_error" not in diag
+    assert applied == [["E-0001"]]
